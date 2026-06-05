@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+
+        background-color: #f0f0f0;
+    }
+
+    .ball1,
+    .ball2,
+    .ball3 {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        backdrop-filter: blur(5px);
+    }
+
+    .ball1 {
+        width: 25%;
+        height: 50%;
+        background-color: rgba(201, 38, 122, 0.3);
+        z-index: 1;
+    }
+
+    .ball3 {
+        width: 0%;
+        height: 0%;
+        background-color: rgb(238, 70, 132);
+        z-index: 3;
+    }
+
+
+    .ball2 {
+        width: 0%;
+        height: 0%;
+        background-color: rgb(255, 255, 255);
+        z-index: 2;
+    }
+
+    .lorem1,
+    .lorem2,
+    .lorem3 {
+        color: black;
+        position: absolute;
+        z-index: 10;
+        font-size: 1rem;
+        font-family: sans-serif;
+
+        opacity: 0;
+        transition: opacity 0.8s ease-in-out;
+    }
+
+    .japan {
+        color: rgb(255, 103, 43);
+        position: absolute;
+        z-index: 10;
+        font-size: 3rem;
+        font-family: sans-serif;
+        opacity: 0;
+        transition: opacity 0.8s ease-in-out;
+    }
+
+        .lorem11,
+        .lorem22,
+        .lorem33 {
+        background-color: black;
+        position: absolute;
+        z-index: 10;
+        font-size: 3rem;
+        font-family: sans-serif;
+        opacity: 0;
+        transition: opacity 0.8s ease-in-out;
+    }
+
+    .fl1,
+    .fl2,
+    .fl3 {
+        color: rgb(47, 47, 47);
+        position: absolute;
+        z-index: 10;
+        font-size: 1rem;
+        font-family: sans-serif;
+        opacity: 0;
+        transition: opacity 0.8s ease-in-out;
+    }
+
+    .lorem1 {
+        top: 50%;
+        left: 10%;
+    }
+
+      .lorem11 {
+        top: 50.2%;
+        left: 10%;
+        position: absolute;
+        height: 15px;
+        width: 45px;
+        background-color: black;
+    }
+
+    .lorem2 {
+        top: 50%;
+        left: 20%;
+    }
+
+       .lorem22 {
+        top: 50.2%;
+        left: 20%;
+        position: absolute;
+        height: 15px;
+        width: 48px;
+        background-color: black;
+    }
+
+    .lorem3 {
+        top: 50%;
+        left: 30%;
+    }
+       .lorem33 {
+        top: 50.2%;
+        left: 30%;
+        position: absolute;
+    height: 15px;
+        width: 48px;
+        background-color: black;
+    }
+
+    .japan {
+        top: 10%;
+        left: 46%;
+    }
+
+    .fl1 {
+        top: 40%;
+        left: 70%;
+    }
+    .fl2 {
+        top: 50%;
+        left: 70%;
+    }
+    .fl3 {
+        top: 55%;
+        left: 70%;
+    }
+</style>
+</head>
+
+<body>
+
+    <div class="ball1"></div>
+    <div class="ball2"></div>
+    <div class="lorem1">
+        lorem1
+    </div>
+
+    <div class="lorem2">
+        lorem2
+    </div>
+
+    <div class="lorem3">
+        lorem3
+    </div>
+
+      <div class="lorem11">
+        
+    </div>
+
+    <div class="lorem22">
+        
+    </div>
+
+    <div class="lorem33">
+        
+    </div>
+
+    <div class="japan">
+        Japan
+    </div>
+
+    <div class="ball3">
+
+    </div>
+
+
+    <div class="fl1">
+        <small><b><small><b>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Commodi explicabo asperiores
+                        cumque quia, iusto ipsam pariatur modi aspernatur placeat.</b></small></b></small>
+    </div>
+
+
+    <div class="fl2">
+        <small><small>lorem ipsum lorem</small></small>
+    </div>
+
+
+    <div class="fl3">
+        <small><small>lorem ipsum lorem</small></small>
+    </div>
+</body>
+
+</html>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script type="text/javascript" src="script.js"></script>
